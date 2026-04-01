@@ -51,8 +51,7 @@ function Nav({ currentPage, navigate }: { currentPage: PageName; navigate: Navig
     <nav className="sticky top-0 w-full z-50 bg-[#f9f9f6]/80 backdrop-blur-xl">
       <div className="flex justify-between items-center w-full px-5 sm:px-8 py-4 sm:py-5 max-w-7xl mx-auto">
         <button onClick={() => navigate("home")} className="text-lg sm:text-xl font-bold tracking-tighter text-[#18281e]" style={f}>
-          W&amp;A
-          <span className="hidden sm:inline"> — Wolpert &amp; Associates</span>
+          Wolpert &amp; Associates
         </button>
 
         <div className="hidden md:flex items-center gap-10 text-base tracking-tight" style={f}>
